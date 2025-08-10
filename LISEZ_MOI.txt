@@ -1,0 +1,16 @@
+----------------------------
+AVANT D'EXÉCUTER LES TESTS :
+----------------------------
+
+1) Enlevez le private de l'attribut tournois dans la classe InfosStatsTournois. 
+   N'OUBLIEZ PAS de le remettre avant de rendre votre classe.
+
+2) Placez le fichier tournoisToString.txt a la racine de votre projet.
+
+3) Placez le fichier atp_matches_2019.csv a la racine de votre projet.
+
+4) Placez la classe de tests TestsPartielsInfosStatsTennis.java dans le paquetage 
+   par defaut de votre projet et executez la methode main.
+
+ 
+ 
